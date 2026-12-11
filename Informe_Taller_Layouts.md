@@ -313,8 +313,7 @@ Registro de las cinco nuevas Activities:
 ```
 
 > **Captura principal:** Pantalla principal con la botonera del taller
-<img width="301" height="660" alt="image" src="https://github.com/user-attachments/assets/9a7f64a2-0973-41d4-8527-3df48f9dae5e" />
-
+<img width="301" height="657" alt="image" src="https://github.com/user-attachments/assets/6d2c3524-9d95-47d3-94ea-ce1d1766bea0" />
 ---
 
 ## 4. Ejercicio 1: LinearLayout — Tarjeta de perfil
