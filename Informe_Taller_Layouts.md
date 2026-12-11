@@ -1,7 +1,7 @@
 # Taller práctico: Layouts en Android Studio
 
-**Estudiante:** [Tu nombre completo]
-**Asignatura:** [Nombre de la asignatura]
+**Estudiante:** Luis Alejandro Aguilar Solano
+**Asignatura:** Plataformas Moviles
 **Fecha:** 11 de diciembre de 2026
 **Repositorio:** https://github.com/LuisAg1256/ProyectoAndroidStudio
 **Entorno:** Android Studio, plantilla *Empty Views Activity* (Kotlin)
@@ -312,9 +312,8 @@ Registro de las cinco nuevas Activities:
 </manifest>
 ```
 
-> 📷 **Captura principal:** Pantalla principal con la botonera del taller
->
-> ![Pantalla principal con la botonera del taller](capturas/principal.png)
+> **Captura principal:** Pantalla principal con la botonera del taller
+<img width="301" height="660" alt="image" src="https://github.com/user-attachments/assets/9a7f64a2-0973-41d4-8527-3df48f9dae5e" />
 
 ---
 
@@ -398,13 +397,8 @@ Registro de las cinco nuevas Activities:
 </LinearLayout>
 ```
 
-> 📷 **Captura ejercicio1:** Ejercicio 1 ejecutándose en el emulador (3 botones iguales y biografía de 3 líneas)
->
-> ![Ejercicio 1 ejecutándose en el emulador (3 botones iguales y biografía de 3 líneas)](capturas/ejercicio1.png)
-
-> 📷 **Captura ejercicio1_weight2:** (Opcional) Ejercicio 1 con el segundo botón en layout_weight=2
->
-> ![(Opcional) Ejercicio 1 con el segundo botón en layout_weight=2](capturas/ejercicio1_weight2.png)
+>  **Captura ejercicio1:** Ejercicio 1 ejecutándose en el emulador (3 botones iguales y biografía de 3 líneas)
+<img width="874" height="751" alt="image" src="https://github.com/user-attachments/assets/cb865573-1a43-4840-b602-995f1fd8eb93" />
 
 ### Resolución de tareas
 
@@ -480,8 +474,8 @@ Registro de las cinco nuevas Activities:
 ```
 
 > 📷 **Captura ejercicio2:** Ejercicio 2 ejecutándose en el emulador
->
-> ![Ejercicio 2 ejecutándose en el emulador](capturas/ejercicio2.png)
+<img width="891" height="774" alt="image" src="https://github.com/user-attachments/assets/9274a405-8ecc-4ce5-a7ff-966d23d54a1c" />
+
 
 ### Resolución de tareas
 
@@ -600,12 +594,12 @@ Registro de las cinco nuevas Activities:
 ```
 
 > 📷 **Captura ejercicio3_vertical:** Ejercicio 3 en vertical
->
-> ![Ejercicio 3 en vertical](capturas/ejercicio3_vertical.png)
+
+<img width="868" height="735" alt="image" src="https://github.com/user-attachments/assets/3d4c8e56-9c27-4820-962b-bff465285658" />
 
 > 📷 **Captura ejercicio3_horizontal:** Ejercicio 3 girado a horizontal (con ScrollView)
->
-> ![Ejercicio 3 girado a horizontal (con ScrollView)](capturas/ejercicio3_horizontal.png)
+<img width="871" height="725" alt="image" src="https://github.com/user-attachments/assets/6a4ac807-0f1b-4d13-8a6c-020024af5894" />
+
 
 ### Resolución de tareas
 
@@ -709,8 +703,8 @@ Registro de las cinco nuevas Activities:
 ```
 
 > 📷 **Captura ejercicio4:** Ejercicio 4 ejecutándose en el emulador (insignia y banner)
->
-> ![Ejercicio 4 ejecutándose en el emulador (insignia y banner)](capturas/ejercicio4.png)
+<img width="295" height="661" alt="image" src="https://github.com/user-attachments/assets/8c3c699c-8912-4e7e-bdc9-d2529db323fc" />
+
 
 ### Resolución de tareas
 
@@ -863,8 +857,8 @@ Registro de las cinco nuevas Activities:
 ```
 
 > 📷 **Captura ejercicio5:** Ejercicio 5 ejecutándose en el emulador
->
-> ![Ejercicio 5 ejecutándose en el emulador](capturas/ejercicio5.png)
+<img width="874" height="742" alt="image" src="https://github.com/user-attachments/assets/f748e126-1ed9-47e1-8b5f-fe7b77af65b3" />
+
 
 ### Resolución de tareas
 
