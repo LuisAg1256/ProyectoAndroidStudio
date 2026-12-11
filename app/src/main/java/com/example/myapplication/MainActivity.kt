@@ -5,25 +5,31 @@ import android.os.Bundle
 import android.widget.Button
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
-            insets
+        aplicarInsets(findViewById(R.id.main))
+
+        // Botón para ir a Home2
+        findViewById<Button>(R.id.button).setOnClickListener {
+            startActivity(Intent(this, Home2::class.java))
         }
 
-        // Configurar botón para ir a Home2
-        val btn = findViewById<Button>(R.id.button)
-        btn.setOnClickListener {
-            val irHome = Intent(this, Home2::class.java)
-            startActivity(irHome)
+        // Botonera del taller: cada botón abre un ejercicio
+        val ejercicios = mapOf(
+            R.id.btnEjercicio1 to Ejercicio1Activity::class.java,
+            R.id.btnEjercicio2 to Ejercicio2Activity::class.java,
+            R.id.btnEjercicio3 to Ejercicio3Activity::class.java,
+            R.id.btnEjercicio4 to Ejercicio4Activity::class.java,
+            R.id.btnEjercicio5 to Ejercicio5Activity::class.java
+        )
+        for ((idBoton, actividad) in ejercicios) {
+            findViewById<Button>(idBoton).setOnClickListener {
+                startActivity(Intent(this, actividad))
+            }
         }
     }
 }
