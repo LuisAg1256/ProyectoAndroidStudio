@@ -8,6 +8,7 @@ import androidx.appcompat.app.AppCompatActivity
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
+        setTheme(R.style.Theme_MyApplication) // Cambia al tema normal al iniciar la app
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
@@ -16,6 +17,16 @@ class MainActivity : AppCompatActivity() {
         // Botón para ir a Home2
         findViewById<Button>(R.id.button).setOnClickListener {
             startActivity(Intent(this, Home2::class.java))
+        }
+
+        // Botón Clase 2 (GPS)
+        findViewById<Button>(R.id.button3).setOnClickListener {
+            startActivity(Intent(this, GpsActivity::class.java))
+        }
+
+        // Botón Clase 4 Taller (Medidor)
+        findViewById<Button>(R.id.btnClase4).setOnClickListener {
+            startActivity(Intent(this, MedidorActivity::class.java))
         }
 
         // Botonera del taller: cada botón abre un ejercicio

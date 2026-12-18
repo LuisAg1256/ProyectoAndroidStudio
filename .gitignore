@@ -1,15 +1,42 @@
+# Android Studio / Gradle
 *.iml
 .gradle
 /local.properties
+local.properties
+/build
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+*.hprof
+
+# IDE: se ignoran cachés y archivos personales; la configuración compartida sí se sube
 /.idea/caches
 /.idea/libraries
 /.idea/modules.xml
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml
+*.local
+
+# Firmas y secretos (nunca subir claves ni contraseñas)
+*.jks
+*.keystore
+keystore.properties
+.env
+
+# Compilados, paquetes y logs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+
+# Sistema operativo
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
+Thumbs.db
+desktop.ini
